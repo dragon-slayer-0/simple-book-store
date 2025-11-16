@@ -99,6 +99,12 @@ class AuthController {
             res.json(failedResp(null, "Error when verifying refresh token"));
         }
     }
+
+    async verifyToken(req = request, res = response, next) {
+        
+
+        next()
+    }
 }
 
 module.exports = {
